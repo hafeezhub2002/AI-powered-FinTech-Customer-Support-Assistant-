@@ -1,0 +1,1424 @@
+{
+  "sample_1.pdf": {
+    "pages": 25,
+    "title": "FinBase Fixed Deposits & Wealth Products Master Guidelines",
+    "doc_code": "FB-POL-FDW-2026-V3",
+    "effective_date": "October 1, 2026",
+    "rupee_audit": {
+      "square_box_u25a0": 0,
+      "unicode_rupee_u20b9": 0,
+      "ascii_I_before_number_total": 121,
+      "unique_I_tokens_sample": [
+        "I1,000",
+        "I10",
+        "I10.",
+        "I100",
+        "I40,000",
+        "I5,00,000",
+        "I50,00,000",
+        "I50,000",
+        "I500"
+      ],
+      "suspicious_I_tokens": [
+        "I10."
+      ]
+    },
+    "currency_span_font": null,
+    "toc_sections_missing_in_body": [
+      21
+    ],
+    "body_section_count": 24,
+    "boilerplate_groups": [
+      {
+        "count": 9,
+        "headings": [
+          "Section 7: Wealth Portfolio Risk & Asset Management Standards 7",
+          "Section 8: Wealth Portfolio Risk & Asset Management Standards 8",
+          "Section 10: Wealth Portfolio Risk & Asset Management Standards 10",
+          "Section 11: Wealth Portfolio Risk & Asset Management Standards 11",
+          "Section 13: Wealth Portfolio Risk & Asset Management Standards 13",
+          "Section 15: Wealth Portfolio Risk & Asset Management Standards 15",
+          "Section 16: Wealth Portfolio Risk & Asset Management Standards 16",
+          "Section 18: Wealth Portfolio Risk & Asset Management Standards 18",
+          "Section 19: Wealth Portfolio Risk & Asset Management Standards 19"
+        ]
+      }
+    ],
+    "broken_currency_values": {
+      "I50,00": 11,
+      "I5,00": 10
+    },
+    "faq_audit": {
+      "total_faqs": 100,
+      "parse_errors": [],
+      "unique_questions": 10,
+      "answer_conflicts": {},
+      "missing_section_refs": {},
+      "sample_unique_q_and_refs": [
+        {
+          "q": "What is the interest rate for senior citizens on a 1-year Fixed Deposit?",
+          "refs": [
+            "1"
+          ]
+        },
+        {
+          "q": "What penalty is charged if I break my Fixed Deposit before maturity?",
+          "refs": [
+            "2"
+          ]
+        },
+        {
+          "q": "How can I avoid TDS deduction on my fixed deposit interest earnings?",
+          "refs": [
+            "3"
+          ]
+        },
+        {
+          "q": "What is the minimum amount required to start a Mutual Fund SIP?",
+          "refs": [
+            "4"
+          ]
+        },
+        {
+          "q": "What is the minimum amount to buy digital gold on FinBase?",
+          "refs": [
+            "5"
+          ]
+        },
+        {
+          "q": "Does FinBase offer cryptocurrency trading like Bitcoin or Ethereum?",
+          "refs": [
+            "22"
+          ]
+        },
+        {
+          "q": "Can I apply for a loan against agricultural farmland?",
+          "refs": [
+            "22"
+          ]
+        },
+        {
+          "q": "Does FinBase give intraday stock market tips or options trading advice?",
+          "refs": [
+            "22"
+          ]
+        },
+        {
+          "q": "What is the maximum amount I can deposit in a single Fixed Deposit?",
+          "refs": [
+            "1"
+          ]
+        },
+        {
+          "q": "Are deposits on FinBase insured?",
+          "refs": []
+        }
+      ]
+    },
+    "tables": {
+      "total_tables_found": 17,
+      "continuation_fragments_without_header": 1,
+      "key_tables_sample": [
+        {
+          "page": 1,
+          "rows": 6,
+          "cols": 4,
+          "header": [
+            "Tenure Bucket",
+            "Regular Customer Rate (p.a.)",
+            "Senior Citizen Rate (60+ yrs)",
+            "Compounding Frequency"
+          ],
+          "sample_row": [
+            "7 days to 180 days",
+            "5.50% p.a.",
+            "6.00% p.a.",
+            "At Maturity"
+          ]
+        },
+        {
+          "page": 2,
+          "rows": 5,
+          "cols": 5,
+          "header": [
+            "Asset Class",
+            "Min Investment",
+            "Liquidity TAT",
+            "Risk Category",
+            "Custody Partner"
+          ],
+          "sample_row": [
+            "Large Cap Equity MF",
+            "I100 SIP",
+            "T + 2 Days",
+            "Very High",
+            "CAMS / KFintech"
+          ]
+        },
+        {
+          "page": 3,
+          "rows": 5,
+          "cols": 5,
+          "header": [
+            "Asset Class",
+            "Min Investment",
+            "Liquidity TAT",
+            "Risk Category",
+            "Custody Partner"
+          ],
+          "sample_row": [
+            "Large Cap Equity MF",
+            "I100 SIP",
+            "T + 2 Days",
+            "Very High",
+            "CAMS / KFintech"
+          ]
+        },
+        {
+          "page": 3,
+          "rows": 5,
+          "cols": 5,
+          "header": [
+            "Asset Class",
+            "Min Investment",
+            "Liquidity TAT",
+            "Risk Category",
+            "Custody Partner"
+          ],
+          "sample_row": [
+            "Large Cap Equity MF",
+            "I100 SIP",
+            "T + 2 Days",
+            "Very High",
+            "CAMS / KFintech"
+          ]
+        },
+        {
+          "page": 8,
+          "rows": 5,
+          "cols": 5,
+          "header": [
+            "Asset Class",
+            "Min Investment",
+            "Liquidity TAT",
+            "Risk Category",
+            "Custody Partner"
+          ],
+          "sample_row": [
+            "Large Cap Equity MF",
+            "I100 SIP",
+            "T + 2 Days",
+            "Very High",
+            "CAMS / KFintech"
+          ]
+        }
+      ]
+    }
+  },
+  "sample_2.pdf": {
+    "pages": 25,
+    "title": "FinBase Payments, UPI & Refund Settlement SOP",
+    "doc_code": "FB-SOP-PAY-2026-V4",
+    "effective_date": "October 1, 2026",
+    "rupee_audit": {
+      "square_box_u25a0": 0,
+      "unicode_rupee_u20b9": 0,
+      "ascii_I_before_number_total": 49,
+      "unique_I_tokens_sample": [
+        "I1,00,000",
+        "I1,00,000,",
+        "I100",
+        "I5,000"
+      ],
+      "suspicious_I_tokens": [
+        "I1,00,000,"
+      ]
+    },
+    "currency_span_font": null,
+    "toc_sections_missing_in_body": [
+      22
+    ],
+    "body_section_count": 23,
+    "boilerplate_groups": [
+      {
+        "count": 11,
+        "headings": [
+          "Section 4: Payment Gateway Mechanics & Settlement Standards 4",
+          "Section 6: Payment Gateway Mechanics & Settlement Standards 6",
+          "Section 7: Payment Gateway Mechanics & Settlement Standards 7",
+          "Section 9: Payment Gateway Mechanics & Settlement Standards 9",
+          "Section 10: Payment Gateway Mechanics & Settlement Standards 10",
+          "Section 12: Payment Gateway Mechanics & Settlement Standards 12",
+          "Section 14: Payment Gateway Mechanics & Settlement Standards 14",
+          "Section 15: Payment Gateway Mechanics & Settlement Standards 15",
+          "Section 17: Payment Gateway Mechanics & Settlement Standards 17",
+          "Section 19: Payment Gateway Mechanics & Settlement Standards 19",
+          "Section 20: Payment Gateway Mechanics & Settlement Standards 20"
+        ]
+      }
+    ],
+    "broken_currency_values": {
+      "I1,00": 22
+    },
+    "faq_audit": {
+      "total_faqs": 100,
+      "parse_errors": [],
+      "unique_questions": 10,
+      "answer_conflicts": {},
+      "missing_section_refs": {},
+      "sample_unique_q_and_refs": [
+        {
+          "q": "My UPI transaction failed but money was deducted. When will I receive a refund?",
+          "refs": [
+            "2"
+          ]
+        },
+        {
+          "q": "What compensation is payable if my failed transaction refund is delayed?",
+          "refs": [
+            "2"
+          ]
+        },
+        {
+          "q": "What is the UPI transfer limit during the first 24 hours of resetting my PIN?",
+          "refs": [
+            "1"
+          ]
+        },
+        {
+          "q": "What is the standard daily transaction limit for UPI payments?",
+          "refs": [
+            "1"
+          ]
+        },
+        {
+          "q": "How do I raise a dispute for an unauthorized debit on my account?",
+          "refs": [
+            "3"
+          ]
+        },
+        {
+          "q": "When do I get provisional credit for a disputed merchant transaction?",
+          "refs": [
+            "3"
+          ]
+        },
+        {
+          "q": "Can I cancel a completed UPI payment?",
+          "refs": []
+        },
+        {
+          "q": "Why did my UPI payment fail with response code U69?",
+          "refs": []
+        },
+        {
+          "q": "Does FinBase charge any fee for UPI transactions?",
+          "refs": []
+        },
+        {
+          "q": "What is the maximum limit for a single UPI payment?",
+          "refs": []
+        }
+      ]
+    },
+    "tables": {
+      "total_tables_found": 20,
+      "continuation_fragments_without_header": 2,
+      "key_tables_sample": [
+        {
+          "page": 2,
+          "rows": 5,
+          "cols": 5,
+          "header": [
+            "Protocol ID",
+            "Response Code",
+            "System Meaning",
+            "Customer Message",
+            "Action"
+          ],
+          "sample_row": [
+            "PAY-ERR-401",
+            "U16",
+            "Risk Threshold Exceeded",
+            "Payment blocked for security",
+            "Prompt Biometric Step-up"
+          ]
+        },
+        {
+          "page": 2,
+          "rows": 4,
+          "cols": 5,
+          "header": [
+            "Protocol ID",
+            "Response Code",
+            "System Meaning",
+            "Customer Message",
+            "Action"
+          ],
+          "sample_row": [
+            "PAY-ERR-501",
+            "U16",
+            "Risk Threshold Exceeded",
+            "Payment blocked for security",
+            "Prompt Biometric Step-up"
+          ]
+        },
+        {
+          "page": 3,
+          "rows": 1,
+          "cols": 5,
+          "header": [
+            "PAY-ERR-504",
+            "U88",
+            "Mandate Insufficient Balance",
+            "Mandate debit bounced",
+            "Levies standard bounce fee"
+          ],
+          "sample_row": []
+        },
+        {
+          "page": 3,
+          "rows": 5,
+          "cols": 5,
+          "header": [
+            "Protocol ID",
+            "Response Code",
+            "System Meaning",
+            "Customer Message",
+            "Action"
+          ],
+          "sample_row": [
+            "PAY-ERR-601",
+            "U16",
+            "Risk Threshold Exceeded",
+            "Payment blocked for security",
+            "Prompt Biometric Step-up"
+          ]
+        },
+        {
+          "page": 3,
+          "rows": 5,
+          "cols": 5,
+          "header": [
+            "Protocol ID",
+            "Response Code",
+            "System Meaning",
+            "Customer Message",
+            "Action"
+          ],
+          "sample_row": [
+            "PAY-ERR-701",
+            "U16",
+            "Risk Threshold Exceeded",
+            "Payment blocked for security",
+            "Prompt Biometric Step-up"
+          ]
+        },
+        {
+          "page": 8,
+          "rows": 5,
+          "cols": 5,
+          "header": [
+            "Protocol ID",
+            "Response Code",
+            "System Meaning",
+            "Customer Message",
+            "Action"
+          ],
+          "sample_row": [
+            "PAY-ERR-1901",
+            "U16",
+            "Risk Threshold Exceeded",
+            "Payment blocked for security",
+            "Prompt Biometric Step-up"
+          ]
+        }
+      ]
+    }
+  },
+  "sample_3.pdf": {
+    "pages": 26,
+    "title": "FinBase Credit Cards Comprehensive Handbook & Cardholder Agreement",
+    "doc_code": "FB-POL-CC-2026-V5",
+    "effective_date": "October 1, 2026",
+    "rupee_audit": {
+      "square_box_u25a0": 0,
+      "unicode_rupee_u20b9": 0,
+      "ascii_I_before_number_total": 145,
+      "unique_I_tokens_sample": [
+        "I0",
+        "I1,00,000",
+        "I1,000",
+        "I1,20,000",
+        "I1.2L",
+        "I10,000",
+        "I199",
+        "I2,500.",
+        "I25,000",
+        "I250",
+        "I300",
+        "I4,999"
+      ],
+      "suspicious_I_tokens": [
+        "I2,500."
+      ]
+    },
+    "currency_span_font": null,
+    "toc_sections_missing_in_body": [
+      22
+    ],
+    "body_section_count": 23,
+    "boilerplate_groups": [
+      {
+        "count": 10,
+        "headings": [
+          "Section 5: Credit Card Processing Rules & Security Standards 5",
+          "Section 7: Credit Card Processing Rules & Security Standards 7",
+          "Section 8: Credit Card Processing Rules & Security Standards 8",
+          "Section 10: Credit Card Processing Rules & Security Standards 10",
+          "Section 12: Credit Card Processing Rules & Security Standards 12",
+          "Section 13: Credit Card Processing Rules & Security Standards 13",
+          "Section 15: Credit Card Processing Rules & Security Standards 15",
+          "Section 17: Credit Card Processing Rules & Security Standards 17",
+          "Section 18: Credit Card Processing Rules & Security Standards 18",
+          "Section 20: Credit Card Processing Rules & Security Standards 20"
+        ]
+      }
+    ],
+    "broken_currency_values": {
+      "I1,20": 11,
+      "I5,00": 1,
+      "I1,00": 17
+    },
+    "faq_audit": {
+      "total_faqs": 100,
+      "parse_errors": [],
+      "unique_questions": 10,
+      "answer_conflicts": {},
+      "missing_section_refs": {
+        "What is the foreign currency markup on the FinBase Luxe card?": [
+          "1.2"
+        ],
+        "What is the annual fee for the FinBase Luxe card and how can I get it waived?": [
+          "1.2"
+        ],
+        "Does the FinBase Neo card have any annual or joining fees?": [
+          "1.1"
+        ],
+        "How many complimentary airport lounge visits come with the FinBase Luxe card?": [
+          "1.2"
+        ],
+        "What is the interest rate charged on unpaid credit card bills?": [
+          "3.3"
+        ],
+        "What is the foreign currency markup fee on the FinBase Metal card?": [
+          "1.3"
+        ],
+        "How is the Minimum Amount Due (MAD) calculated?": [
+          "3.2"
+        ]
+      },
+      "sample_unique_q_and_refs": [
+        {
+          "q": "What is the foreign currency markup on the FinBase Luxe card?",
+          "refs": [
+            "1.2"
+          ]
+        },
+        {
+          "q": "What is the annual fee for the FinBase Luxe card and how can I get it waived?",
+          "refs": [
+            "1.2"
+          ]
+        },
+        {
+          "q": "Does the FinBase Neo card have any annual or joining fees?",
+          "refs": [
+            "1.1"
+          ]
+        },
+        {
+          "q": "How many complimentary airport lounge visits come with the FinBase Luxe card?",
+          "refs": [
+            "1.2"
+          ]
+        },
+        {
+          "q": "What is the interest rate charged on unpaid credit card bills?",
+          "refs": [
+            "3.3"
+          ]
+        },
+        {
+          "q": "What is the foreign currency markup fee on the FinBase Metal card?",
+          "refs": [
+            "1.3"
+          ]
+        },
+        {
+          "q": "Can I freeze my credit card temporarily if I lose it?",
+          "refs": []
+        },
+        {
+          "q": "How is the Minimum Amount Due (MAD) calculated?",
+          "refs": [
+            "3.2"
+          ]
+        },
+        {
+          "q": "What is the cash withdrawal fee from ATMs using a FinBase credit card?",
+          "refs": [
+            "21"
+          ]
+        },
+        {
+          "q": "When is credit limit enhancement reviewed?",
+          "refs": [
+            "2"
+          ]
+        }
+      ]
+    },
+    "tables": {
+      "total_tables_found": 20,
+      "continuation_fragments_without_header": 2,
+      "key_tables_sample": [
+        {
+          "page": 3,
+          "rows": 5,
+          "cols": 5,
+          "header": [
+            "Rule ID",
+            "Category",
+            "Parameter Check",
+            "Standard Limit",
+            "Risk Action"
+          ],
+          "sample_row": [
+            "CC-SEC-401",
+            "Velocity",
+            "Max transactions per hour",
+            "5 swipes",
+            "SMS Verification Step-up"
+          ]
+        },
+        {
+          "page": 3,
+          "rows": 5,
+          "cols": 5,
+          "header": [
+            "Rule ID",
+            "Category",
+            "Parameter Check",
+            "Standard Limit",
+            "Risk Action"
+          ],
+          "sample_row": [
+            "CC-SEC-501",
+            "Velocity",
+            "Max transactions per hour",
+            "5 swipes",
+            "SMS Verification Step-up"
+          ]
+        },
+        {
+          "page": 3,
+          "rows": 3,
+          "cols": 5,
+          "header": [
+            "Rule ID",
+            "Category",
+            "Parameter Check",
+            "Standard Limit",
+            "Risk Action"
+          ],
+          "sample_row": [
+            "CC-SEC-601",
+            "Velocity",
+            "Max transactions per hour",
+            "5 swipes",
+            "SMS Verification Step-up"
+          ]
+        },
+        {
+          "page": 8,
+          "rows": 5,
+          "cols": 5,
+          "header": [
+            "Rule ID",
+            "Category",
+            "Parameter Check",
+            "Standard Limit",
+            "Risk Action"
+          ],
+          "sample_row": [
+            "CC-SEC-1701",
+            "Velocity",
+            "Max transactions per hour",
+            "5 swipes",
+            "SMS Verification Step-up"
+          ]
+        },
+        {
+          "page": 8,
+          "rows": 5,
+          "cols": 5,
+          "header": [
+            "Rule ID",
+            "Category",
+            "Parameter Check",
+            "Standard Limit",
+            "Risk Action"
+          ],
+          "sample_row": [
+            "CC-SEC-1801",
+            "Velocity",
+            "Max transactions per hour",
+            "5 swipes",
+            "SMS Verification Step-up"
+          ]
+        },
+        {
+          "page": 9,
+          "rows": 5,
+          "cols": 5,
+          "header": [
+            "Rule ID",
+            "Category",
+            "Parameter Check",
+            "Standard Limit",
+            "Risk Action"
+          ],
+          "sample_row": [
+            "CC-SEC-1901",
+            "Velocity",
+            "Max transactions per hour",
+            "5 swipes",
+            "SMS Verification Step-up"
+          ]
+        }
+      ]
+    }
+  },
+  "sample_4.pdf": {
+    "pages": 25,
+    "title": "FinBase Digital Savings Accounts & Banking Operations Manual",
+    "doc_code": "FB-POL-SAV-2026-V3",
+    "effective_date": "October 1, 2026",
+    "rupee_audit": {
+      "square_box_u25a0": 0,
+      "unicode_rupee_u20b9": 0,
+      "ascii_I_before_number_total": 235,
+      "unique_I_tokens_sample": [
+        "I0",
+        "I1,00,000",
+        "I10",
+        "I10,00,000",
+        "I10L",
+        "I199",
+        "I1L",
+        "I2,00,000",
+        "I21",
+        "I25,000",
+        "I4,00,000",
+        "I5,00,0"
+      ],
+      "suspicious_I_tokens": []
+    },
+    "currency_span_font": null,
+    "toc_sections_missing_in_body": [
+      22
+    ],
+    "body_section_count": 23,
+    "boilerplate_groups": [
+      {
+        "count": 11,
+        "headings": [
+          "Section 4: Savings Account Telemetry & Operational Standards 4",
+          "Section 6: Savings Account Telemetry & Operational Standards 6",
+          "Section 7: Savings Account Telemetry & Operational Standards 7",
+          "Section 9: Savings Account Telemetry & Operational Standards 9",
+          "Section 11: Savings Account Telemetry & Operational Standards 11",
+          "Section 12: Savings Account Telemetry & Operational Standards 12",
+          "Section 14: Savings Account Telemetry & Operational Standards 14",
+          "Section 15: Savings Account Telemetry & Operational Standards 15",
+          "Section 17: Savings Account Telemetry & Operational Standards 17",
+          "Section 19: Savings Account Telemetry & Operational Standards 19",
+          "Section 20: Savings Account Telemetry & Operational Standards 20"
+        ]
+      }
+    ],
+    "broken_currency_values": {
+      "I1,00": 40,
+      "I10,00": 12,
+      "I5,00": 28,
+      "I2,00": 34,
+      "I5,00,0": 17,
+      "I4,00": 10
+    },
+    "faq_audit": {
+      "total_faqs": 100,
+      "parse_errors": [],
+      "unique_questions": 10,
+      "answer_conflicts": {},
+      "missing_section_refs": {},
+      "sample_unique_q_and_refs": [
+        {
+          "q": "What is the minimum balance required for a FinBase Digital Savings Account?",
+          "refs": [
+            "1"
+          ]
+        },
+        {
+          "q": "What interest rate do I get if my account balance is I5,00,000?",
+          "refs": [
+            "2"
+          ]
+        },
+        {
+          "q": "What is the maximum interest rate offered on savings accounts?",
+          "refs": [
+            "2"
+          ]
+        },
+        {
+          "q": "How many free ATM withdrawals are available each month?",
+          "refs": [
+            "3"
+          ]
+        },
+        {
+          "q": "Are IMPS or NEFT fund transfers chargeable?",
+          "refs": [
+            "3"
+          ]
+        },
+        {
+          "q": "What is the daily transaction limit for UPI payments?",
+          "refs": [
+            "3"
+          ]
+        },
+        {
+          "q": "When is savings account interest credited?",
+          "refs": [
+            "2"
+          ]
+        },
+        {
+          "q": "What is the cost of the virtual debit card?",
+          "refs": []
+        },
+        {
+          "q": "Can I request a physical debit card?",
+          "refs": []
+        },
+        {
+          "q": "Is there any fee for closing my savings account?",
+          "refs": []
+        }
+      ]
+    },
+    "tables": {
+      "total_tables_found": 22,
+      "continuation_fragments_without_header": 2,
+      "key_tables_sample": [
+        {
+          "page": 2,
+          "rows": 4,
+          "cols": 3,
+          "header": [
+            "Daily Balance Slab",
+            "Annual Interest Rate (p.a.)",
+            "Calculation Basis"
+          ],
+          "sample_row": [
+            "Up to I1,00,000",
+            "3.50% p.a.",
+            "Daily ledger closing balance"
+          ]
+        },
+        {
+          "page": 2,
+          "rows": 5,
+          "cols": 5,
+          "header": [
+            "Standard Code",
+            "Service Type",
+            "Daily Limit",
+            "Monthly Cap",
+            "Fee Beyond Limit"
+          ],
+          "sample_row": [
+            "SAV-OPS-401",
+            "POS E-commerce",
+            "I2,00,000",
+            "No Cap",
+            "Free"
+          ]
+        },
+        {
+          "page": 2,
+          "rows": 1,
+          "cols": 5,
+          "header": [
+            "Standard Code",
+            "Service Type",
+            "Daily Limit",
+            "Monthly Cap",
+            "Fee Beyond Limit"
+          ],
+          "sample_row": []
+        },
+        {
+          "page": 3,
+          "rows": 4,
+          "cols": 5,
+          "header": [
+            "SAV-OPS-501",
+            "POS E-commerce",
+            "I2,00,000",
+            "No Cap",
+            "Free"
+          ],
+          "sample_row": [
+            "SAV-OPS-502",
+            "International POS",
+            "I1,00,000",
+            "I5,00,000",
+            "1.5% Forex Fee"
+          ]
+        },
+        {
+          "page": 3,
+          "rows": 5,
+          "cols": 5,
+          "header": [
+            "Standard Code",
+            "Service Type",
+            "Daily Limit",
+            "Monthly Cap",
+            "Fee Beyond Limit"
+          ],
+          "sample_row": [
+            "SAV-OPS-601",
+            "POS E-commerce",
+            "I2,00,000",
+            "No Cap",
+            "Free"
+          ]
+        },
+        {
+          "page": 3,
+          "rows": 5,
+          "cols": 5,
+          "header": [
+            "Standard Code",
+            "Service Type",
+            "Daily Limit",
+            "Monthly Cap",
+            "Fee Beyond Limit"
+          ],
+          "sample_row": [
+            "SAV-OPS-701",
+            "POS E-commerce",
+            "I2,00,000",
+            "No Cap",
+            "Free"
+          ]
+        }
+      ]
+    }
+  },
+  "sample_5.pdf": {
+    "pages": 26,
+    "title": "FinBase Personal Loans Master Policy & Operational Manual",
+    "doc_code": "FB-POL-PL-2026-V4",
+    "effective_date": "October 1, 2026",
+    "rupee_audit": {
+      "square_box_u25a0": 0,
+      "unicode_rupee_u20b9": 0,
+      "ascii_I_before_number_total": 88,
+      "unique_I_tokens_sample": [
+        "I1,00,0",
+        "I1,000",
+        "I1,000,",
+        "I1,50,000",
+        "I1,50,001",
+        "I1.5L",
+        "I10,00,000",
+        "I10,00,000.",
+        "I10,00,001",
+        "I100",
+        "I15,00,000",
+        "I15,000"
+      ],
+      "suspicious_I_tokens": [
+        "I1,000,",
+        "I10,00,000.",
+        "I15,000.",
+        "I35,000,"
+      ]
+    },
+    "currency_span_font": null,
+    "toc_sections_missing_in_body": [],
+    "body_section_count": 27,
+    "boilerplate_groups": [
+      {
+        "count": 8,
+        "headings": [
+          "Section 7: Operational Procedures, Underwriting Rules & Standards 7",
+          "Section 9: Operational Procedures, Underwriting Rules & Standards 9",
+          "Section 11: Operational Procedures, Underwriting Rules & Standards 11",
+          "Section 12: Operational Procedures, Underwriting Rules & Standards 12",
+          "Section 14: Operational Procedures, Underwriting Rules & Standards 14",
+          "Section 16: Operational Procedures, Underwriting Rules & Standards 16",
+          "Section 17: Operational Procedures, Underwriting Rules & Standards 17",
+          "Section 19: Operational Procedures, Underwriting Rules & Standards 19"
+        ]
+      },
+      {
+        "count": 2,
+        "headings": [
+          "Section 13: Operational Procedures, Underwriting Rules & Standards 13",
+          "Section 18: Operational Procedures, Underwriting Rules & Standards 18"
+        ]
+      },
+      {
+        "count": 2,
+        "headings": [
+          "Section 15: Operational Procedures, Underwriting Rules & Standards 15",
+          "Section 20: Operational Procedures, Underwriting Rules & Standards 20"
+        ]
+      }
+    ],
+    "broken_currency_values": {
+      "I1,50": 2,
+      "I5,00": 2,
+      "I10,00": 16,
+      "I15,00": 11,
+      "I1,00,0": 1
+    },
+    "faq_audit": {
+      "total_faqs": 100,
+      "parse_errors": [],
+      "unique_questions": 10,
+      "answer_conflicts": {},
+      "missing_section_refs": {
+        "What is the foreclosure charge if I close my personal loan in 18 months?": [
+          "4.2"
+        ],
+        "What is the foreclosure charge if I close my personal loan after 26 months?": [
+          "4.2"
+        ],
+        "Can I close my personal loan within 3 months of getting it?": [
+          "4.2"
+        ],
+        "How much part-prepayment can I make without paying any fee?": [
+          "4.1"
+        ],
+        "What happens if my monthly EMI bounces due to insufficient funds?": [
+          "5.2"
+        ],
+        "What is the minimum monthly income to qualify for a salaried personal loan?": [
+          "2.2"
+        ],
+        "What is the minimum credit score required by FinBase for personal loans?": [
+          "2.3"
+        ],
+        "What processing fee is charged on loan approval?": [
+          "4.2"
+        ]
+      },
+      "sample_unique_q_and_refs": [
+        {
+          "q": "What is the foreclosure charge if I close my personal loan in 18 months?",
+          "refs": [
+            "4.2"
+          ]
+        },
+        {
+          "q": "What is the foreclosure charge if I close my personal loan after 26 months?",
+          "refs": [
+            "4.2"
+          ]
+        },
+        {
+          "q": "Can I close my personal loan within 3 months of getting it?",
+          "refs": [
+            "4.2"
+          ]
+        },
+        {
+          "q": "How much part-prepayment can I make without paying any fee?",
+          "refs": [
+            "4.1"
+          ]
+        },
+        {
+          "q": "What happens if my monthly EMI bounces due to insufficient funds?",
+          "refs": [
+            "5.2"
+          ]
+        },
+        {
+          "q": "What is the minimum monthly income to qualify for a salaried personal loan?",
+          "refs": [
+            "2.2"
+          ]
+        },
+        {
+          "q": "What is the minimum credit score required by FinBase for personal loans?",
+          "refs": [
+            "2.3"
+          ]
+        },
+        {
+          "q": "What is the maximum personal loan amount available at FinBase?",
+          "refs": [
+            "3"
+          ]
+        },
+        {
+          "q": "What are the available loan repayment tenures?",
+          "refs": [
+            "3"
+          ]
+        },
+        {
+          "q": "What processing fee is charged on loan approval?",
+          "refs": [
+            "4.2"
+          ]
+        }
+      ]
+    },
+    "tables": {
+      "total_tables_found": 16,
+      "continuation_fragments_without_header": 0,
+      "key_tables_sample": [
+        {
+          "page": 2,
+          "rows": 5,
+          "cols": 5,
+          "header": [
+            "Loan Slab Code",
+            "Minimum Amount",
+            "Maximum Amount",
+            "Permitted Tenures (Months)",
+            "Target Segment"
+          ],
+          "sample_row": [
+            "PL-MICRO",
+            "I50,000",
+            "I1,50,000",
+            "12, 18, 24",
+            "First-time Borrowers"
+          ]
+        },
+        {
+          "page": 3,
+          "rows": 5,
+          "cols": 5,
+          "header": [
+            "Metric Code",
+            "Parameter Name",
+            "Tolerance Level",
+            "Escalation Trigger",
+            "Remediation Time"
+          ],
+          "sample_row": [
+            "MET-PL-701",
+            "DTI Threshold",
+            "Under 50%",
+            "Exceeds 55%",
+            "24 Hours"
+          ]
+        },
+        {
+          "page": 8,
+          "rows": 5,
+          "cols": 5,
+          "header": [
+            "Metric Code",
+            "Parameter Name",
+            "Tolerance Level",
+            "Escalation Trigger",
+            "Remediation Time"
+          ],
+          "sample_row": [
+            "MET-PL-1801",
+            "DTI Threshold",
+            "Under 50%",
+            "Exceeds 55%",
+            "24 Hours"
+          ]
+        },
+        {
+          "page": 8,
+          "rows": 5,
+          "cols": 5,
+          "header": [
+            "Metric Code",
+            "Parameter Name",
+            "Tolerance Level",
+            "Escalation Trigger",
+            "Remediation Time"
+          ],
+          "sample_row": [
+            "MET-PL-1901",
+            "DTI Threshold",
+            "Under 50%",
+            "Exceeds 55%",
+            "24 Hours"
+          ]
+        },
+        {
+          "page": 9,
+          "rows": 5,
+          "cols": 5,
+          "header": [
+            "Metric Code",
+            "Parameter Name",
+            "Tolerance Level",
+            "Escalation Trigger",
+            "Remediation Time"
+          ],
+          "sample_row": [
+            "MET-PL-2001",
+            "DTI Threshold",
+            "Under 50%",
+            "Exceeds 55%",
+            "24 Hours"
+          ]
+        },
+        {
+          "page": 9,
+          "rows": 11,
+          "cols": 4,
+          "header": [
+            "Fee Category",
+            "Standard Charge",
+            "Tax Applicability",
+            "Waiver Condition"
+          ],
+          "sample_row": [
+            "Application Processing Fee",
+            "1.5% of loan amount (Min I1,000, Max I15,000)",
+            "18% GST Extra",
+            "Non-refundable"
+          ]
+        }
+      ]
+    }
+  },
+  "sample_6.pdf": {
+    "pages": 25,
+    "title": "FinBase KYC Verification, Compliance & Security Master Document",
+    "doc_code": "FB-POL-KYC-SEC-2026-V5",
+    "effective_date": "October 1, 2026",
+    "rupee_audit": {
+      "square_box_u25a0": 0,
+      "unicode_rupee_u20b9": 0,
+      "ascii_I_before_number_total": 48,
+      "unique_I_tokens_sample": [
+        "I1,00,000,",
+        "I1,00,000.",
+        "I10,000",
+        "I10,000.",
+        "I2,000.",
+        "I5,000",
+        "I50,000"
+      ],
+      "suspicious_I_tokens": [
+        "I1,00,000,",
+        "I1,00,000.",
+        "I10,000.",
+        "I2,000."
+      ]
+    },
+    "currency_span_font": null,
+    "toc_sections_missing_in_body": [
+      21,
+      22
+    ],
+    "body_section_count": 25,
+    "boilerplate_groups": [
+      {
+        "count": 8,
+        "headings": [
+          "Section 8: Information Security Architecture & Telemetry Standards 8",
+          "Section 10: Information Security Architecture & Telemetry Standards 10",
+          "Section 11: Information Security Architecture & Telemetry Standards 11",
+          "Section 13: Information Security Architecture & Telemetry Standards 13",
+          "Section 15: Information Security Architecture & Telemetry Standards 15",
+          "Section 16: Information Security Architecture & Telemetry Standards 16",
+          "Section 18: Information Security Architecture & Telemetry Standards 18",
+          "Section 19: Information Security Architecture & Telemetry Standards 19"
+        ]
+      },
+      {
+        "count": 3,
+        "headings": [
+          "Section KYC-EXT-001: Extended Operational Protocol 1",
+          "Section KYC-EXT-002: Extended Operational Protocol 2",
+          "Section KYC-EXT-003: Extended Operational Protocol 3"
+        ]
+      }
+    ],
+    "broken_currency_values": {
+      "I1,00": 11
+    },
+    "faq_audit": {
+      "total_faqs": 100,
+      "parse_errors": [],
+      "unique_questions": 10,
+      "answer_conflicts": {},
+      "missing_section_refs": {},
+      "sample_unique_q_and_refs": [
+        {
+          "q": "What documents are required to complete Video KYC verification?",
+          "refs": [
+            "3"
+          ]
+        },
+        {
+          "q": "What are the operating hours for Video KYC agents?",
+          "refs": [
+            "3"
+          ]
+        },
+        {
+          "q": "When does an account become dormant due to inactivity?",
+          "refs": [
+            "4"
+          ]
+        },
+        {
+          "q": "What is the customer liability policy if fraud is reported within 3 days?",
+          "refs": [
+            "5"
+          ]
+        },
+        {
+          "q": "What is the emergency helpline number to report fraud or freeze my cards?",
+          "refs": [
+            "6"
+          ]
+        },
+        {
+          "q": "What Officially Valid Documents (OVD) are accepted for KYC?",
+          "refs": [
+            "2"
+          ]
+        },
+        {
+          "q": "What is the transaction limit on a Minimum KYC account?",
+          "refs": [
+            "1"
+          ]
+        },
+        {
+          "q": "Can I complete Video KYC using a scanned soft copy of my PAN card?",
+          "refs": [
+            "3"
+          ]
+        },
+        {
+          "q": "How can I reactivate my dormant bank account?",
+          "refs": [
+            "4"
+          ]
+        },
+        {
+          "q": "When is Two-Factor Authentication (2FA) mandatory?",
+          "refs": [
+            "7"
+          ]
+        }
+      ]
+    },
+    "tables": {
+      "total_tables_found": 15,
+      "continuation_fragments_without_header": 1,
+      "key_tables_sample": [
+        {
+          "page": 3,
+          "rows": 5,
+          "cols": 5,
+          "header": [
+            "Security Layer",
+            "Standard Implemented",
+            "Frequency",
+            "Audit Body",
+            "Certification"
+          ],
+          "sample_row": [
+            "Data at Rest",
+            "AES-256 GCM",
+            "Continuous",
+            "CERT-In Empaneled",
+            "ISO 27001"
+          ]
+        },
+        {
+          "page": 3,
+          "rows": 5,
+          "cols": 5,
+          "header": [
+            "Security Layer",
+            "Standard Implemented",
+            "Frequency",
+            "Audit Body",
+            "Certification"
+          ],
+          "sample_row": [
+            "Data at Rest",
+            "AES-256 GCM",
+            "Continuous",
+            "CERT-In Empaneled",
+            "ISO 27001"
+          ]
+        },
+        {
+          "page": 3,
+          "rows": 3,
+          "cols": 5,
+          "header": [
+            "Security Layer",
+            "Standard Implemented",
+            "Frequency",
+            "Audit Body",
+            "Certification"
+          ],
+          "sample_row": [
+            "Data at Rest",
+            "AES-256 GCM",
+            "Continuous",
+            "CERT-In Empaneled",
+            "ISO 27001"
+          ]
+        },
+        {
+          "page": 8,
+          "rows": 5,
+          "cols": 5,
+          "header": [
+            "Security Layer",
+            "Standard Implemented",
+            "Frequency",
+            "Audit Body",
+            "Certification"
+          ],
+          "sample_row": [
+            "Data at Rest",
+            "AES-256 GCM",
+            "Continuous",
+            "CERT-In Empaneled",
+            "ISO 27001"
+          ]
+        }
+      ]
+    }
+  }
+}

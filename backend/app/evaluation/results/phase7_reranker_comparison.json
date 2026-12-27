@@ -1,0 +1,169 @@
+{
+  "reranker_model": "Xenova/ms-marco-MiniLM-L-6-v2",
+  "ram_before_mb": null,
+  "ram_after_mb": null,
+  "results": [
+    {
+      "config": "vector_clean",
+      "top_k": 3,
+      "tune": {
+        "n": 20,
+        "precision": 0.7333,
+        "recall": 0.875,
+        "mrr": 0.8333,
+        "latency_ms": 45.2
+      },
+      "held_out": {
+        "n": 9,
+        "precision": 0.5556,
+        "recall": 0.8148,
+        "mrr": 0.7037,
+        "latency_ms": 30.4
+      }
+    },
+    {
+      "config": "vector_clean",
+      "top_k": 5,
+      "tune": {
+        "n": 20,
+        "precision": 0.68,
+        "recall": 0.925,
+        "mrr": 0.8333,
+        "latency_ms": 17.6
+      },
+      "held_out": {
+        "n": 9,
+        "precision": 0.4222,
+        "recall": 0.9074,
+        "mrr": 0.7315,
+        "latency_ms": 20.8
+      }
+    },
+    {
+      "config": "vector_clean",
+      "top_k": 8,
+      "tune": {
+        "n": 20,
+        "precision": 0.5312,
+        "recall": 0.925,
+        "mrr": 0.8333,
+        "latency_ms": 22.3
+      },
+      "held_out": {
+        "n": 9,
+        "precision": 0.2917,
+        "recall": 0.963,
+        "mrr": 0.7315,
+        "latency_ms": 18.1
+      }
+    },
+    {
+      "config": "hybrid_clean",
+      "top_k": 3,
+      "tune": {
+        "n": 20,
+        "precision": 0.7,
+        "recall": 0.85,
+        "mrr": 0.8,
+        "latency_ms": 17.4
+      },
+      "held_out": {
+        "n": 9,
+        "precision": 0.4444,
+        "recall": 0.8333,
+        "mrr": 0.6852,
+        "latency_ms": 16.2
+      }
+    },
+    {
+      "config": "hybrid_clean",
+      "top_k": 5,
+      "tune": {
+        "n": 20,
+        "precision": 0.68,
+        "recall": 1.0,
+        "mrr": 0.8125,
+        "latency_ms": 16.9
+      },
+      "held_out": {
+        "n": 9,
+        "precision": 0.4,
+        "recall": 0.963,
+        "mrr": 0.713,
+        "latency_ms": 16.3
+      }
+    },
+    {
+      "config": "hybrid_clean",
+      "top_k": 8,
+      "tune": {
+        "n": 20,
+        "precision": 0.5687,
+        "recall": 1.0,
+        "mrr": 0.8125,
+        "latency_ms": 18.2
+      },
+      "held_out": {
+        "n": 9,
+        "precision": 0.3472,
+        "recall": 1.0,
+        "mrr": 0.713,
+        "latency_ms": 18.1
+      }
+    },
+    {
+      "config": "hybrid_plus_reranker",
+      "top_k": 3,
+      "tune": {
+        "n": 20,
+        "precision": 0.7167,
+        "recall": 0.95,
+        "mrr": 0.9083,
+        "latency_ms": 997.4
+      },
+      "held_out": {
+        "n": 9,
+        "precision": 0.6296,
+        "recall": 0.8704,
+        "mrr": 0.7593,
+        "latency_ms": 954.6
+      }
+    },
+    {
+      "config": "hybrid_plus_reranker",
+      "top_k": 5,
+      "tune": {
+        "n": 20,
+        "precision": 0.64,
+        "recall": 1.0,
+        "mrr": 0.9083,
+        "latency_ms": 793.7
+      },
+      "held_out": {
+        "n": 9,
+        "precision": 0.4889,
+        "recall": 0.963,
+        "mrr": 0.7593,
+        "latency_ms": 833.8
+      }
+    },
+    {
+      "config": "hybrid_plus_reranker",
+      "top_k": 8,
+      "tune": {
+        "n": 20,
+        "precision": 0.5312,
+        "recall": 1.0,
+        "mrr": 0.9083,
+        "latency_ms": 891.0
+      },
+      "held_out": {
+        "n": 9,
+        "precision": 0.3333,
+        "recall": 1.0,
+        "mrr": 0.7593,
+        "latency_ms": 993.5
+      }
+    }
+  ]
+}

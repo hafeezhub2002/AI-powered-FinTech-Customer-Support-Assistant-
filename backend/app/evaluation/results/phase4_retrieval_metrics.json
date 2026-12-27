@@ -1,0 +1,479 @@
+{
+  "ablations": [
+    {
+      "config": "vector_clean",
+      "top_k": 3,
+      "tune": {
+        "n": 20,
+        "precision": 0.7333,
+        "recall": 0.875,
+        "mrr": 0.8333
+      },
+      "held_out": {
+        "n": 9,
+        "precision": 0.5556,
+        "recall": 0.8148,
+        "mrr": 0.7037
+      }
+    },
+    {
+      "config": "vector_clean",
+      "top_k": 5,
+      "tune": {
+        "n": 20,
+        "precision": 0.68,
+        "recall": 0.925,
+        "mrr": 0.8333
+      },
+      "held_out": {
+        "n": 9,
+        "precision": 0.4222,
+        "recall": 0.9074,
+        "mrr": 0.7315
+      }
+    },
+    {
+      "config": "vector_clean",
+      "top_k": 8,
+      "tune": {
+        "n": 20,
+        "precision": 0.5312,
+        "recall": 0.925,
+        "mrr": 0.8333
+      },
+      "held_out": {
+        "n": 9,
+        "precision": 0.2917,
+        "recall": 0.963,
+        "mrr": 0.7315
+      }
+    },
+    {
+      "config": "bm25_clean",
+      "top_k": 3,
+      "tune": {
+        "n": 20,
+        "precision": 0.5667,
+        "recall": 0.775,
+        "mrr": 0.7667
+      },
+      "held_out": {
+        "n": 9,
+        "precision": 0.3704,
+        "recall": 0.7222,
+        "mrr": 0.6481
+      }
+    },
+    {
+      "config": "bm25_clean",
+      "top_k": 5,
+      "tune": {
+        "n": 20,
+        "precision": 0.58,
+        "recall": 0.85,
+        "mrr": 0.7767
+      },
+      "held_out": {
+        "n": 9,
+        "precision": 0.3111,
+        "recall": 0.7593,
+        "mrr": 0.6759
+      }
+    },
+    {
+      "config": "bm25_clean",
+      "top_k": 8,
+      "tune": {
+        "n": 20,
+        "precision": 0.4813,
+        "recall": 0.975,
+        "mrr": 0.7901
+      },
+      "held_out": {
+        "n": 9,
+        "precision": 0.25,
+        "recall": 0.8519,
+        "mrr": 0.6759
+      }
+    },
+    {
+      "config": "hybrid_clean",
+      "top_k": 3,
+      "tune": {
+        "n": 20,
+        "precision": 0.7,
+        "recall": 0.85,
+        "mrr": 0.8
+      },
+      "held_out": {
+        "n": 9,
+        "precision": 0.4444,
+        "recall": 0.8333,
+        "mrr": 0.6852
+      }
+    },
+    {
+      "config": "hybrid_clean",
+      "top_k": 5,
+      "tune": {
+        "n": 20,
+        "precision": 0.68,
+        "recall": 1.0,
+        "mrr": 0.8125
+      },
+      "held_out": {
+        "n": 9,
+        "precision": 0.4,
+        "recall": 0.963,
+        "mrr": 0.713
+      }
+    },
+    {
+      "config": "hybrid_clean",
+      "top_k": 8,
+      "tune": {
+        "n": 20,
+        "precision": 0.5687,
+        "recall": 1.0,
+        "mrr": 0.8125
+      },
+      "held_out": {
+        "n": 9,
+        "precision": 0.3472,
+        "recall": 1.0,
+        "mrr": 0.713
+      }
+    },
+    {
+      "config": "vector_raw_with_boilerplate",
+      "top_k": 3,
+      "tune": {
+        "n": 20,
+        "precision": 0.6833,
+        "recall": 0.725,
+        "mrr": 0.75
+      },
+      "held_out": {
+        "n": 9,
+        "precision": 0.4074,
+        "recall": 0.5556,
+        "mrr": 0.5556
+      }
+    },
+    {
+      "config": "vector_raw_with_boilerplate",
+      "top_k": 5,
+      "tune": {
+        "n": 20,
+        "precision": 0.65,
+        "recall": 0.725,
+        "mrr": 0.75
+      },
+      "held_out": {
+        "n": 9,
+        "precision": 0.3333,
+        "recall": 0.5556,
+        "mrr": 0.5556
+      }
+    },
+    {
+      "config": "vector_raw_with_boilerplate",
+      "top_k": 8,
+      "tune": {
+        "n": 20,
+        "precision": 0.6312,
+        "recall": 0.725,
+        "mrr": 0.75
+      },
+      "held_out": {
+        "n": 9,
+        "precision": 0.2917,
+        "recall": 0.5556,
+        "mrr": 0.5556
+      }
+    },
+    {
+      "config": "hybrid_raw_with_boilerplate",
+      "top_k": 3,
+      "tune": {
+        "n": 20,
+        "precision": 0.6333,
+        "recall": 0.725,
+        "mrr": 0.725
+      },
+      "held_out": {
+        "n": 9,
+        "precision": 0.4074,
+        "recall": 0.5556,
+        "mrr": 0.5556
+      }
+    },
+    {
+      "config": "hybrid_raw_with_boilerplate",
+      "top_k": 5,
+      "tune": {
+        "n": 20,
+        "precision": 0.63,
+        "recall": 0.725,
+        "mrr": 0.725
+      },
+      "held_out": {
+        "n": 9,
+        "precision": 0.3333,
+        "recall": 0.5556,
+        "mrr": 0.5556
+      }
+    },
+    {
+      "config": "hybrid_raw_with_boilerplate",
+      "top_k": 8,
+      "tune": {
+        "n": 20,
+        "precision": 0.6062,
+        "recall": 0.75,
+        "mrr": 0.725
+      },
+      "held_out": {
+        "n": 9,
+        "precision": 0.2917,
+        "recall": 0.5556,
+        "mrr": 0.5556
+      }
+    }
+  ],
+  "cosine_distributions": {
+    "answered": {
+      "count": 27,
+      "min": 0.7353,
+      "max": 0.8969,
+      "mean": 0.8365,
+      "items": [
+        {
+          "id": "Q13",
+          "sim": 0.7353,
+          "q": "What is the credit card late payment fee if my balance due is ₹8,000?"
+        },
+        {
+          "id": "Q22",
+          "sim": 0.746,
+          "q": "I want to pay back a lump sum of my personal loan without closing it fully. What's the fee-free rule?"
+        },
+        {
+          "id": "Q24",
+          "sim": 0.752,
+          "q": "If someone fraudulently uses my account and I report it after 5 days, what is my liability?"
+        },
+        {
+          "id": "Q03",
+          "sim": 0.761,
+          "q": "What happens if I break my Fixed Deposit after 5 days?"
+        },
+        {
+          "id": "Q17",
+          "sim": 0.7853,
+          "q": "What is the daily limit for Contactless Tap payments on the FinBase Savings Account debit card?"
+        },
+        {
+          "id": "Q21",
+          "sim": 0.7978,
+          "q": "What is the minimum income and credit score for a salaried personal loan, and what loan slab covers ₹8,00,000?"
+        },
+        {
+          "id": "Q10",
+          "sim": 0.8048,
+          "q": "If I accidentally paid the wrong merchant and want to dispute it, how many days do I have to complain and when does temporary credit arrive?"
+        },
+        {
+          "id": "Q02",
+          "sim": 0.8103,
+          "q": "What is the FD interest rate for a senior citizen on a 1 year to less than 2 years tenure, and how is it compounded?"
+        },
+        {
+          "id": "Q19",
+          "sim": 0.8226,
+          "q": "Can I foreclose my personal loan after 4 months, or after 30 months?"
+        },
+        {
+          "id": "Q15",
+          "sim": 0.8342,
+          "q": "How much annual interest rate do I earn on a ₹5,00,000 savings account balance across the slabs?"
+        },
+        {
+          "id": "Q23",
+          "sim": 0.8355,
+          "q": "What are the Video KYC operating hours and what items must I have ready?"
+        },
+        {
+          "id": "Q04",
+          "sim": 0.8393,
+          "q": "At what annual FD interest threshold is TDS deducted for regular customers versus senior citizens, and what if PAN is not linked?"
+        },
+        {
+          "id": "Q06",
+          "sim": 0.8471,
+          "q": "My failed UPI transaction was debited. When will it be reversed and what compensation do I get if delayed?"
+        },
+        {
+          "id": "Q05",
+          "sim": 0.8497,
+          "q": "Are deposits on FinBase insured, and up to what amount?"
+        },
+        {
+          "id": "Q25",
+          "sim": 0.8523,
+          "q": "What is the standard daily UPI limit, and what is the savings account IMPS daily limit and fee?"
+        },
+        {
+          "id": "Q08",
+          "sim": 0.8525,
+          "q": "What does UPI response code U69 mean and what should the customer do?"
+        },
+        {
+          "id": "Q07",
+          "sim": 0.855,
+          "q": "What is my UPI payment limit right after resetting my UPI PIN?"
+        },
+        {
+          "id": "Q12",
+          "sim": 0.8654,
+          "q": "How is the FinBase Luxe annual fee waived, and what are its lounge visit rules?"
+        },
+        {
+          "id": "Q18",
+          "sim": 0.8708,
+          "q": "What is the foreclosure charge if I close my personal loan in 18 months? Is GST extra?"
+        },
+        {
+          "id": "Q14",
+          "sim": 0.8755,
+          "q": "If I withdraw ₹10,000 cash from an ATM using my FinBase credit card, what is the cash advance fee (before GST) and does it get a grace period?"
+        },
+        {
+          "id": "Q27",
+          "sim": 0.8755,
+          "q": "How long is it valid for?"
+        },
+        {
+          "id": "Q11",
+          "sim": 0.8808,
+          "q": "What are the annual fee and cashback exclusions on the FinBase Neo Credit Card?"
+        },
+        {
+          "id": "Q20",
+          "sim": 0.8819,
+          "q": "What is the personal loan cancellation or reversal fee within the 3-day cooling period?"
+        },
+        {
+          "id": "Q16",
+          "sim": 0.8821,
+          "q": "How many free ATM withdrawals do I get per month on a FinBase Savings Account, and what is the charge after that?"
+        },
+        {
+          "id": "Q09",
+          "sim": 0.8849,
+          "q": "For a failed IMPS technical reversal, what is the FinBase standard SLA and delay compensation?"
+        },
+        {
+          "id": "Q26",
+          "sim": 0.8899,
+          "q": "What about senior citizens?"
+        },
+        {
+          "id": "Q01",
+          "sim": 0.8969,
+          "q": "What is the minimum deposit required to open a Fixed Deposit on FinBase?"
+        }
+      ]
+    },
+    "not_offered": {
+      "count": 2,
+      "min": 0.8523,
+      "max": 0.8803,
+      "mean": 0.8663,
+      "items": [
+        {
+          "id": "Q28",
+          "sim": 0.8523,
+          "q": "Can I buy Bitcoin or trade cryptocurrency on FinBase?"
+        },
+        {
+          "id": "Q29",
+          "sim": 0.8803,
+          "q": "Does FinBase offer a mortgage loan against my agricultural farmland?"
+        }
+      ]
+    },
+    "not_found": {
+      "count": 2,
+      "min": 0.7676,
+      "max": 0.7838,
+      "mean": 0.7757,
+      "items": [
+        {
+          "id": "Q31",
+          "sim": 0.7676,
+          "q": "What are the eligibility rules and charges for a FinBase NRI NRE/NRO savings account?"
+        },
+        {
+          "id": "Q30",
+          "sim": 0.7838,
+          "q": "Does FinBase provide a 30-year home loan and what is its interest rate?"
+        }
+      ]
+    }
+  },
+  "hybrid_k5_misses": [
+    {
+      "id": "Q21",
+      "split": "held_out",
+      "q": "What is the minimum income and credit score for a salaried personal loan, and what loan slab covers ₹8,00,000?",
+      "expected": [
+        {
+          "source": "sample_5.pdf",
+          "sections": [
+            "2.2"
+          ]
+        },
+        {
+          "source": "sample_5.pdf",
+          "sections": [
+            "2.3"
+          ]
+        },
+        {
+          "source": "sample_5.pdf",
+          "sections": [
+            "3"
+          ]
+        }
+      ],
+      "got": [
+        [
+          "sample_5.pdf",
+          "23",
+          "faq"
+        ],
+        [
+          "sample_5.pdf",
+          "23",
+          "faq"
+        ],
+        [
+          "sample_5.pdf",
+          "23",
+          "faq"
+        ],
+        [
+          "sample_5.pdf",
+          "2.2",
+          "policy"
+        ],
+        [
+          "sample_5.pdf",
+          "3",
+          "table"
+        ]
+      ]
+    }
+  ]
+}

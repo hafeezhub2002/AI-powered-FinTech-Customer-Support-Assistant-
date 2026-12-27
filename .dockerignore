@@ -1,0 +1,16 @@
+.env
+.git
+.gitignore
+**/__pycache__
+**/*.pyc
+.pytest_cache
+frontend/node_modules
+frontend/dist
+backend/vector_store/*
+!backend/vector_store/.gitkeep
+backend/data/chunks.jsonl
+backend/data/chunks_raw.jsonl
+backend/app/evaluation/results/eval_cache_*.jsonl
+*.pkl
+README.md
+VIDEO_SCRIPT.md

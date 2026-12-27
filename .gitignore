@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment & secrets
+.env
+*.env
+!.env.example
+
+# Generated vector index & local caches
+backend/vector_store/*
+!backend/vector_store/.gitkeep
+backend/data/chunks.jsonl
+backend/data/chunks_raw.jsonl
+*.pkl
+
+# Node / React frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Evaluation scratch
+*.tmp
+backend/app/evaluation/results/eval_cache_*.jsonl
+
+# Local-only notes (kept out of GitHub repo)
+VIDEO_SCRIPT.md
